@@ -1,0 +1,59 @@
+
+db.createCollection("helpRequest")
+db.helpRequest.insertMany([
+{
+_id:1,
+locationId:1,
+desc:"Stuck in the elevator",
+phone:"0527115618",
+statusId:1,
+numPeople:3,
+priorityId:1,
+volunteerId:null
+},
+{
+_id:2,
+locationId:2,
+desc:"Trapped in a fire",
+phone:"0527115231",
+statusId:2,
+numPeople:1,
+priorityId:2,
+volunteerId:3
+},
+{
+_id:3,
+locationId:3,
+desc:"Trapped in car",
+phone:"0523222222",
+statusId:3,
+numPeople:2,
+priorityId:2,
+volunteerId:3
+},
+{
+_id:4,
+locationId:4,
+desc:"Urgent trip",
+phone:"0504136506",
+statusId:2,
+numPeople:1,
+priorityId:2,
+volunteerId:4
+},
+{
+_id:5,
+locationId:5,
+desc:"Panzer in the wheel",
+phone:"0583283822",
+statusId:2,
+numPeople:5,
+priorityId:3,
+volunteerId:5
+}
+])
+
+
+
+
+

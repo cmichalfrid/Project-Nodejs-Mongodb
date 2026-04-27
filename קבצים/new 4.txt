@@ -1,0 +1,15 @@
+db.createCollection("status")
+db.status.insertMany([
+{
+_id:1,
+name:"waiting"
+},
+{
+_id:2,
+name:"in treatment"
+},
+{
+_id:3,
+name:"finished"
+}
+])
